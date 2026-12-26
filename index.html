@@ -1,106 +1,379 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kareem Safwat | Cyber security student</title>
-<meta name="description" content="Portfolio of Kareem Safwat, a first year cyber security student at CNU with a frontend background.">
-<meta property="og:title" content="Kareem Safwat | Cyber security student">
-<meta property="og:description" content="Cyber security learner with a frontend background.">
-<meta property="og:type" content="website">
-<link rel="icon" href="favicon.svg">
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
-<script src="https://kit.fontawesome.com/b75fbf77b8.js" crossorigin="anonymous"></script>
-</head>
-<body>
-<a class="skip" href="#main">Skip to content</a>
-<nav aria-label="Main"><span id="pill"></span><span id="bar"></span><a href="#top">Home</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
-</nav>
-<main id="main">
-<header class="wrap hero" id="top">
-<div>
-<div class="photo"><span>KS</span><img src="me.jpg" alt="Kareem Safwat" onerror="this.remove()"></div>
-<h1>Kareem Safwat</h1>
-<p class="lede">First year cyber security student at CNU with a frontend background. I’m now working through a penetration testing roadmap.</p>
-<div class="row">
-<a class="btn primary" href="#projects">View my projects</a>
-<button class="btn" id="cv" disabled>Download CV</button>
-</div>
-</div>
-<div class="card scan">
-<p>$ scan kareem --skills</p>
-<table>
-<thead><tr><th scope="col">Skill</th><th scope="col">State</th><th scope="col">Used for</th></tr></thead>
-<tbody>
-<tr><td>HTML</td><td class="open">open</td><td>Page structure</td></tr>
-<tr><td>CSS</td><td class="open">open</td><td>Layout and style</td></tr>
-<tr><td>JavaScript</td><td class="open">open</td><td>Interaction</td></tr>
-<tr><td>C++</td><td class="open">open</td><td>Fundamentals</td></tr>
-<tr><td>Python</td><td>learning</td><td>Scripting</td></tr>
-<tr><td>Pentesting</td><td>learning</td><td>Roadmap</td></tr>
-</tbody>
-</table>
-</div>
-</header>
-<div class="wrap ground"><button id="buddy" aria-label="Say hi"><span id="say" aria-live="polite">hi, I’m Kareem</span><svg id="px" viewBox="0 0 12 16" shape-rendering="crispEdges" aria-hidden="true"></svg></button></div>
-<div class="marquee" aria-hidden="true"><div><span>HTML <svg class="ic" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M214.86,180.12a8,8,0,0,1-11,2.74L136,142.13V216a8,8,0,0,1-16,0V142.13L52.12,182.86a8,8,0,1,1-8.23-13.72L112.45,128,43.89,86.86a8,8,0,1,1,8.23-13.72L120,113.87V40a8,8,0,0,1,16,0v73.87l67.88-40.73a8,8,0,1,1,8.23,13.72L143.55,128l68.56,41.14A8,8,0,0,1,214.86,180.12Z"/></svg></span><span>CSS <svg class="ic" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M214.86,180.12a8,8,0,0,1-11,2.74L136,142.13V216a8,8,0,0,1-16,0V142.13L52.12,182.86a8,8,0,1,1-8.23-13.72L112.45,128,43.89,86.86a8,8,0,1,1,8.23-13.72L120,113.87V40a8,8,0,0,1,16,0v73.87l67.88-40.73a8,8,0,1,1,8.23,13.72L143.55,128l68.56,41.14A8,8,0,0,1,214.86,180.12Z"/></svg></span><span>JavaScript <svg class="ic" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M214.86,180.12a8,8,0,0,1-11,2.74L136,142.13V216a8,8,0,0,1-16,0V142.13L52.12,182.86a8,8,0,1,1-8.23-13.72L112.45,128,43.89,86.86a8,8,0,1,1,8.23-13.72L120,113.87V40a8,8,0,0,1,16,0v73.87l67.88-40.73a8,8,0,1,1,8.23,13.72L143.55,128l68.56,41.14A8,8,0,0,1,214.86,180.12Z"/></svg></span><span>C++ <svg class="ic" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M214.86,180.12a8,8,0,0,1-11,2.74L136,142.13V216a8,8,0,0,1-16,0V142.13L52.12,182.86a8,8,0,1,1-8.23-13.72L112.45,128,43.89,86.86a8,8,0,1,1,8.23-13.72L120,113.87V40a8,8,0,0,1,16,0v73.87l67.88-40.73a8,8,0,1,1,8.23,13.72L143.55,128l68.56,41.14A8,8,0,0,1,214.86,180.12Z"/></svg></span><span>Python <svg class="ic" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M214.86,180.12a8,8,0,0,1-11,2.74L136,142.13V216a8,8,0,0,1-16,0V142.13L52.12,182.86a8,8,0,1,1-8.23-13.72L112.45,128,43.89,86.86a8,8,0,1,1,8.23-13.72L120,113.87V40a8,8,0,0,1,16,0v73.87l67.88-40.73a8,8,0,1,1,8.23,13.72L143.55,128l68.56,41.14A8,8,0,0,1,214.86,180.12Z"/></svg></span><span>Penetration testing <svg class="ic" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M214.86,180.12a8,8,0,0,1-11,2.74L136,142.13V216a8,8,0,0,1-16,0V142.13L52.12,182.86a8,8,0,1,1-8.23-13.72L112.45,128,43.89,86.86a8,8,0,1,1,8.23-13.72L120,113.87V40a8,8,0,0,1,16,0v73.87l67.88-40.73a8,8,0,1,1,8.23,13.72L143.55,128l68.56,41.14A8,8,0,0,1,214.86,180.12Z"/></svg></span><span>HTML <svg class="ic" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M214.86,180.12a8,8,0,0,1-11,2.74L136,142.13V216a8,8,0,0,1-16,0V142.13L52.12,182.86a8,8,0,1,1-8.23-13.72L112.45,128,43.89,86.86a8,8,0,1,1,8.23-13.72L120,113.87V40a8,8,0,0,1,16,0v73.87l67.88-40.73a8,8,0,1,1,8.23,13.72L143.55,128l68.56,41.14A8,8,0,0,1,214.86,180.12Z"/></svg></span><span>CSS <svg class="ic" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M214.86,180.12a8,8,0,0,1-11,2.74L136,142.13V216a8,8,0,0,1-16,0V142.13L52.12,182.86a8,8,0,1,1-8.23-13.72L112.45,128,43.89,86.86a8,8,0,1,1,8.23-13.72L120,113.87V40a8,8,0,0,1,16,0v73.87l67.88-40.73a8,8,0,1,1,8.23,13.72L143.55,128l68.56,41.14A8,8,0,0,1,214.86,180.12Z"/></svg></span><span>JavaScript <svg class="ic" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M214.86,180.12a8,8,0,0,1-11,2.74L136,142.13V216a8,8,0,0,1-16,0V142.13L52.12,182.86a8,8,0,1,1-8.23-13.72L112.45,128,43.89,86.86a8,8,0,1,1,8.23-13.72L120,113.87V40a8,8,0,0,1,16,0v73.87l67.88-40.73a8,8,0,1,1,8.23,13.72L143.55,128l68.56,41.14A8,8,0,0,1,214.86,180.12Z"/></svg></span><span>C++ <svg class="ic" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M214.86,180.12a8,8,0,0,1-11,2.74L136,142.13V216a8,8,0,0,1-16,0V142.13L52.12,182.86a8,8,0,1,1-8.23-13.72L112.45,128,43.89,86.86a8,8,0,1,1,8.23-13.72L120,113.87V40a8,8,0,0,1,16,0v73.87l67.88-40.73a8,8,0,1,1,8.23,13.72L143.55,128l68.56,41.14A8,8,0,0,1,214.86,180.12Z"/></svg></span><span>Python <svg class="ic" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M214.86,180.12a8,8,0,0,1-11,2.74L136,142.13V216a8,8,0,0,1-16,0V142.13L52.12,182.86a8,8,0,1,1-8.23-13.72L112.45,128,43.89,86.86a8,8,0,1,1,8.23-13.72L120,113.87V40a8,8,0,0,1,16,0v73.87l67.88-40.73a8,8,0,1,1,8.23,13.72L143.55,128l68.56,41.14A8,8,0,0,1,214.86,180.12Z"/></svg></span><span>Penetration testing <svg class="ic" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M214.86,180.12a8,8,0,0,1-11,2.74L136,142.13V216a8,8,0,0,1-16,0V142.13L52.12,182.86a8,8,0,1,1-8.23-13.72L112.45,128,43.89,86.86a8,8,0,1,1,8.23-13.72L120,113.87V40a8,8,0,0,1,16,0v73.87l67.88-40.73a8,8,0,1,1,8.23,13.72L143.55,128l68.56,41.14A8,8,0,0,1,214.86,180.12Z"/></svg></span><span>HTML <svg class="ic" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M214.86,180.12a8,8,0,0,1-11,2.74L136,142.13V216a8,8,0,0,1-16,0V142.13L52.12,182.86a8,8,0,1,1-8.23-13.72L112.45,128,43.89,86.86a8,8,0,1,1,8.23-13.72L120,113.87V40a8,8,0,0,1,16,0v73.87l67.88-40.73a8,8,0,1,1,8.23,13.72L143.55,128l68.56,41.14A8,8,0,0,1,214.86,180.12Z"/></svg></span><span>CSS <svg class="ic" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M214.86,180.12a8,8,0,0,1-11,2.74L136,142.13V216a8,8,0,0,1-16,0V142.13L52.12,182.86a8,8,0,1,1-8.23-13.72L112.45,128,43.89,86.86a8,8,0,1,1,8.23-13.72L120,113.87V40a8,8,0,0,1,16,0v73.87l67.88-40.73a8,8,0,1,1,8.23,13.72L143.55,128l68.56,41.14A8,8,0,0,1,214.86,180.12Z"/></svg></span><span>JavaScript <svg class="ic" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M214.86,180.12a8,8,0,0,1-11,2.74L136,142.13V216a8,8,0,0,1-16,0V142.13L52.12,182.86a8,8,0,1,1-8.23-13.72L112.45,128,43.89,86.86a8,8,0,1,1,8.23-13.72L120,113.87V40a8,8,0,0,1,16,0v73.87l67.88-40.73a8,8,0,1,1,8.23,13.72L143.55,128l68.56,41.14A8,8,0,0,1,214.86,180.12Z"/></svg></span><span>C++ <svg class="ic" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M214.86,180.12a8,8,0,0,1-11,2.74L136,142.13V216a8,8,0,0,1-16,0V142.13L52.12,182.86a8,8,0,1,1-8.23-13.72L112.45,128,43.89,86.86a8,8,0,1,1,8.23-13.72L120,113.87V40a8,8,0,0,1,16,0v73.87l67.88-40.73a8,8,0,1,1,8.23,13.72L143.55,128l68.56,41.14A8,8,0,0,1,214.86,180.12Z"/></svg></span><span>Python <svg class="ic" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M214.86,180.12a8,8,0,0,1-11,2.74L136,142.13V216a8,8,0,0,1-16,0V142.13L52.12,182.86a8,8,0,1,1-8.23-13.72L112.45,128,43.89,86.86a8,8,0,1,1,8.23-13.72L120,113.87V40a8,8,0,0,1,16,0v73.87l67.88-40.73a8,8,0,1,1,8.23,13.72L143.55,128l68.56,41.14A8,8,0,0,1,214.86,180.12Z"/></svg></span><span>Penetration testing <svg class="ic" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M214.86,180.12a8,8,0,0,1-11,2.74L136,142.13V216a8,8,0,0,1-16,0V142.13L52.12,182.86a8,8,0,1,1-8.23-13.72L112.45,128,43.89,86.86a8,8,0,1,1,8.23-13.72L120,113.87V40a8,8,0,0,1,16,0v73.87l67.88-40.73a8,8,0,1,1,8.23,13.72L143.55,128l68.56,41.14A8,8,0,0,1,214.86,180.12Z"/></svg></span><span>HTML <svg class="ic" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M214.86,180.12a8,8,0,0,1-11,2.74L136,142.13V216a8,8,0,0,1-16,0V142.13L52.12,182.86a8,8,0,1,1-8.23-13.72L112.45,128,43.89,86.86a8,8,0,1,1,8.23-13.72L120,113.87V40a8,8,0,0,1,16,0v73.87l67.88-40.73a8,8,0,1,1,8.23,13.72L143.55,128l68.56,41.14A8,8,0,0,1,214.86,180.12Z"/></svg></span><span>CSS <svg class="ic" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M214.86,180.12a8,8,0,0,1-11,2.74L136,142.13V216a8,8,0,0,1-16,0V142.13L52.12,182.86a8,8,0,1,1-8.23-13.72L112.45,128,43.89,86.86a8,8,0,1,1,8.23-13.72L120,113.87V40a8,8,0,0,1,16,0v73.87l67.88-40.73a8,8,0,1,1,8.23,13.72L143.55,128l68.56,41.14A8,8,0,0,1,214.86,180.12Z"/></svg></span><span>JavaScript <svg class="ic" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M214.86,180.12a8,8,0,0,1-11,2.74L136,142.13V216a8,8,0,0,1-16,0V142.13L52.12,182.86a8,8,0,1,1-8.23-13.72L112.45,128,43.89,86.86a8,8,0,1,1,8.23-13.72L120,113.87V40a8,8,0,0,1,16,0v73.87l67.88-40.73a8,8,0,1,1,8.23,13.72L143.55,128l68.56,41.14A8,8,0,0,1,214.86,180.12Z"/></svg></span><span>C++ <svg class="ic" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M214.86,180.12a8,8,0,0,1-11,2.74L136,142.13V216a8,8,0,0,1-16,0V142.13L52.12,182.86a8,8,0,1,1-8.23-13.72L112.45,128,43.89,86.86a8,8,0,1,1,8.23-13.72L120,113.87V40a8,8,0,0,1,16,0v73.87l67.88-40.73a8,8,0,1,1,8.23,13.72L143.55,128l68.56,41.14A8,8,0,0,1,214.86,180.12Z"/></svg></span><span>Python <svg class="ic" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M214.86,180.12a8,8,0,0,1-11,2.74L136,142.13V216a8,8,0,0,1-16,0V142.13L52.12,182.86a8,8,0,1,1-8.23-13.72L112.45,128,43.89,86.86a8,8,0,1,1,8.23-13.72L120,113.87V40a8,8,0,0,1,16,0v73.87l67.88-40.73a8,8,0,1,1,8.23,13.72L143.55,128l68.56,41.14A8,8,0,0,1,214.86,180.12Z"/></svg></span><span>Penetration testing <svg class="ic" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M214.86,180.12a8,8,0,0,1-11,2.74L136,142.13V216a8,8,0,0,1-16,0V142.13L52.12,182.86a8,8,0,1,1-8.23-13.72L112.45,128,43.89,86.86a8,8,0,1,1,8.23-13.72L120,113.87V40a8,8,0,0,1,16,0v73.87l67.88-40.73a8,8,0,1,1,8.23,13.72L143.55,128l68.56,41.14A8,8,0,0,1,214.86,180.12Z"/></svg></span></div></div>
+  <head>
+    <!-- Title & Favicon -->
+    <title>KAREEM SAFWAT</title>
+    <link rel="shortcut icon" href="imgs/favicon.png" type="image/x-icon" />
 
-<section class="band" aria-label="Tagline"><div class="wrap">
-<p class="tag"><span>I</span> <span>learned</span> <span>how</span> <span>websites</span> <span>are</span> <span>built.</span><br><span>Now</span> <span>I’m</span> <span>learning</span> <span>how</span> <span>they</span> <span>break,</span> <span>and</span> <span>how</span> <span>to</span> <span>protect</span> <span>them.</span> <svg class="ic" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M214.86,180.12a8,8,0,0,1-11,2.74L136,142.13V216a8,8,0,0,1-16,0V142.13L52.12,182.86a8,8,0,1,1-8.23-13.72L112.45,128,43.89,86.86a8,8,0,1,1,8.23-13.72L120,113.87V40a8,8,0,0,1,16,0v73.87l67.88-40.73a8,8,0,1,1,8.23,13.72L143.55,128l68.56,41.14A8,8,0,0,1,214.86,180.12Z"/></svg></p>
-</div></section>
+    <!-- meta tags -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="I'm Kareem Safwat, a Cyber Security student at CNU with a background in front-end development. I build clean, responsive websites and I'm training toward penetration testing."
+    />
+    <meta
+      name="keywords"
+      content="Kareem Safwat, Cyber Security, Penetration Testing, Front-End Developer, HTML, CSS, Python, C++, Portfolio"
+    />
+    <meta name="author" content="Kareem Safwat" />
+    <link rel="canonical" href="https://kareem-safwat-portfolio.vercel.app/" />
 
-<section class="wrap" id="projects">
-<h2><i class="fa-solid fa-code ic"></i> Projects</h2>
-<div class="grid">
-<article class="card">
-<h3>Dashboard</h3>
-<p>Practice build of an admin dashboard with draft, target and news panels.</p>
-<p class="meta">HTML, CSS</p>
-<a class="link" href="https://github.com/Kareem-Safwat/Dashboard" target="_blank" rel="noopener">View code on GitHub <i class="fa-solid fa-arrow-up-right-from-square ic"></i></a>
-</article>
-<article class="card">
-<h3>Landing page</h3>
-<p>Practice build of a website template with several content sections.</p>
-<p class="meta">HTML, CSS</p>
-<a class="link" href="https://github.com/Kareem-Safwat/Landing-Page" target="_blank" rel="noopener">View code on GitHub <i class="fa-solid fa-arrow-up-right-from-square ic"></i></a>
-</article>
-<article class="card">
-<h3>This portfolio</h3>
-<p>A single page site with a particle intro, a custom cursor and a validated contact form, built without frameworks.</p>
-<p class="meta">HTML, CSS, JavaScript</p>
-<a class="link" href="https://github.com/Kareem-Safwat" target="_blank" rel="noopener">More on GitHub</a>
-</article>
-</div>
-</section>
+    <meta property="og:title" content="KAREEM SAFWAT" />
+    <meta
+      property="og:description"
+      content="Cyber Security student and front-end developer. Clean interfaces, and a path toward penetration testing."
+    />
+    <meta property="og:image" content="imgs/favicon.png" />
+    <meta property="og:url" content="https://kareem-safwat-portfolio.vercel.app/" />
+    <meta property="og:type" content="website" />
 
-<section class="wrap" id="contact">
-<h2><i class="fa-regular fa-paper-plane ic"></i> Contact</h2>
-<div class="two">
-<div>
-<p class="lede" style="margin-top:0">Open to learning opportunities, training and teamwork. Based in Giza, Egypt.</p>
-<div class="row">
-<a class="btn" href="https://www.linkedin.com/in/kareem-safwat/" target="_blank" rel="noopener"><i class="fa-brands fa-square-linkedin ic"></i> LinkedIn</a>
-<a class="btn" href="https://github.com/Kareem-Safwat" target="_blank" rel="noopener"><i class="fa-brands fa-github-alt ic"></i> GitHub</a>
-<span id="socials" style="display:contents"></span>
-<a class="btn" href="https://github.com/Kareem-Safwat" target="_blank" rel="noopener"><i class="fa-solid fa-cube ic"></i> Hack The Box</a>
-<a class="btn" id="email" hidden><i class="fa-regular fa-envelope ic"></i> Email me</a>
-</div>
-</div>
-<form class="card" id="form">
-<label>Name<input name="name" autocomplete="name" required></label>
-<label>Email<input name="email" type="email" autocomplete="email" required></label>
-<label>Message<textarea name="message" rows="4" required></textarea></label>
-<input name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" hidden>
-<button class="btn primary">Send message</button>
-<p id="status" role="status"></p>
-</form>
-</div>
-</section>
-</main>
-<footer>
-<div class="wrap foot-end"><span>&copy; 2026 Kareem Safwat</span><a href="#top">Back to top</a></div>
-</footer>
-<script src="script.js"></script>
-</body>
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="KAREEM SAFWAT" />
+    <meta
+      name="twitter:description"
+      content="Cyber Security student and front-end developer. Clean interfaces, and a path toward penetration testing."
+    />
+    <meta name="twitter:image" content="imgs/favicon.png" />
+
+    <!-- fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@600&family=Poppins:wght@400;600;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- css files -->
+    <link rel="stylesheet" href="css/animation.css" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="css/resposive.css" />
+    <!-- Fontawesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+    <!-- Three.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+  </head>
+  <body>
+    <!--? Start navigation bar -->
+    <nav class="navigation sec-margin">
+      <div class="links">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+
+    <!--? Start hero section -->
+    <div class="hero sec-margin p-relative vh-100">
+      <!--# left part -->
+      <div class="left">
+        <h1>Hi,<br />I'm Kareem,<br />Front-end developer</h1>
+        <a href="CV.pdf" download="" target="_blank"><i class="fa-solid fa-download"></i> Download My CV</a>
+      </div>
+      <!--# Right part (3d model) -->
+      <div class="right">
+        <div id="model-container"></div>
+      </div>
+    </div>
+
+    <!--? Start about section -->
+    <div class="about sec-margin vh-100 p-relative" id="about">
+      <div class="bg-tr"></div>
+      <div class="bg-lb"></div>
+      <!--# Start heading -->
+      <div class="heading">
+        <h2>About</h2>
+        <p>Simple code. Big ideas.</p>
+      </div>
+      <div class="cols">
+        <!--# Start about me section -->
+        <div class="col-one">
+          <div class="about-me">
+            <img src="imgs/me.jpg" alt="my photo" />
+            <p>
+              Hi!<br />
+              I am <b>Kareem Safwat</b>, a Cyber Security student at <b>CNU</b> with a background in front-end development. I'm currently following a <b>penetration testing roadmap</b>, to understand how systems are attacked and how to secure them. My goal is to grow into a skilled <b>penetration tester</b> and contribute to building safer digital experiences.
+            </p>
+          </div>
+        </div>
+        <!--# Start Skills and media section -->
+        <div class="col-two">
+          <!--* Start Skills -->
+          <div class="skills">
+            <h3>My Skills</h3>
+            <div class="icons">
+              <div class="skill html" title="HTML">
+                <i class="fa-brands fa-html5" aria-hidden="true"></i>
+              </div>
+              <div class="skill css" title="CSS">
+                <i class="fa-brands fa-css3-alt" aria-hidden="true"></i>
+              </div>
+              <div class="skill js" title="JavaScript">
+                <i class="fa-brands fa-js" aria-hidden="true"></i>
+              </div>
+              <div class="skill python" title="Python">
+                <i class="fa-brands fa-python" aria-hidden="true"></i>
+              </div>
+              <div class="skill cpp" title="C++">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="M22.394 6c-.167-.29-.398-.543-.652-.69L12.926.22c-.509-.294-1.34-.294-1.848 0L2.26 5.31c-.508.293-.923 1.013-.923 1.6v10.18c0 .294.104.62.271.91.167.29.398.543.652.69l8.816 5.09c.508.293 1.34.293 1.848 0l8.816-5.09c.254-.147.485-.4.652-.69.167-.29.27-.616.27-.91V6.91c.003-.294-.1-.62-.268-.91zM12 19.11c-3.92 0-7.109-3.19-7.109-7.11 0-3.92 3.19-7.11 7.11-7.11a7.133 7.133 0 016.156 3.553l-3.076 1.78a3.567 3.567 0 00-3.08-1.78A3.56 3.56 0 008.444 12 3.56 3.56 0 0012 15.555a3.57 3.57 0 003.08-1.778l3.078 1.78A7.135 7.135 0 0112 19.11zm7.11-6.715h-.79v.79h-.79v-.79h-.79v-.79h.79v-.79h.79v.79h.79zm2.962 0h-.79v.79h-.79v-.79h-.79v-.79h.79v-.79h.79v.79h.79z"
+                  />
+                </svg>
+              </div>
+              <div class="skill git" title="Git">
+                <i class="fa-brands fa-git-alt" aria-hidden="true"></i>
+              </div>
+            </div>
+          </div>
+          <!--*Start media -->
+          <div class="social-media">
+            <h3>My Media</h3>
+            <div class="media-links">
+              <a
+                class="github"
+                href="https://github.com/Kareem-Safwat"
+                target="_blank"
+                ><i class="fa-brands fa-github"></i
+              ></a>
+              <a
+                class="linkedin"
+                href="https://www.linkedin.com/in/kareem-safwat/"
+                target="_blank"
+                ><i class="fa-brands fa-linkedin-in"></i
+              ></a>
+              <a
+                class="twitter"
+                href="https://x.com/_Kareem_Safwat_"
+                target="_blank"
+                ><i class="fa-brands fa-x-twitter"></i
+              ></a>
+              <a
+                class="instagram"
+                href="https://www.instagram.com/kareem._.safwat/"
+                target="_blank"
+                ><i class="fa-brands fa-instagram"></i
+              ></a>
+              <a
+                class="facebook"
+                href="https://www.facebook.com/profile.php?id=61571856959560"
+                target="_blank"
+                ><i class="fa-brands fa-facebook-f"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!--? Start Projects Section -->
+    <div class="bg">
+      <div class="projects sec-margin vh-100 p-relative" id="projects">
+        <div class="heading">
+          <h2>Projects</h2>
+          <p>Clean code. Real results.</p>
+        </div>
+        <div class="project-card">
+          <div class="card">
+            <img src="imgs/portfolio.png" alt="portfolio-website" />
+            <div class="description">
+              <h4>Portfolio</h4>
+              <p>
+                Responsive portfolio website showcasing projects, skills, and
+                contact info with modern design.
+              </p>
+            </div>
+            <div class="card-footer">
+              <div class="skills">
+              <i class="fa-brands fa-html5 html-i"></i>
+              <i class="fa-brands fa-css3-alt css-i"></i>
+            </div>
+            <div class="live-preview">
+              <a
+                target="_blank"
+                href="https://github.com/Kareem-Safwat/My-Portfolio"
+                title="See The Code"
+                ><i class="fa-brands fa-github"></i
+              ></a>
+              <a
+                target="_blank"
+                href="https://kareem-safwat.github.io/My-Portfolio/"
+                title="Live Preview"
+                ><i class="fa-solid fa-up-right-from-square"></i
+              ></a>
+            </div>
+            </div>
+          </div>
+          <div class="card">
+            <img src="imgs/Landing-page.png" alt="landing-page-website" />
+            <div class="description">
+              <h4>Landing page</h4>
+              <p>
+                Modern, responsive landing page for agencies, showcasing
+                services, portfolio, testimonials, and pricing plans.
+              </p>
+            </div>
+            <div class="card-footer">
+              <div class="skills">
+              <i class="fa-brands fa-html5 html-i"></i>
+              <i class="fa-brands fa-css3-alt css-i"></i>
+            </div>
+            <div class="live-preview">
+              <a
+                target="_blank"
+                href="https://github.com/Kareem-Safwat/Landing-Page"
+                title="See The Code"
+                ><i class="fa-brands fa-github"></i
+              ></a>
+              <a
+                target="_blank"
+                href="https://kareem-safwat.github.io/Landing-Page/"
+                title="Live Preview"
+                ><i class="fa-solid fa-up-right-from-square"></i
+              ></a>
+            </div>
+            </div>
+          </div>
+          <div class="card">
+            <img src="imgs/dashboard.png" alt="dashboard-website" />
+            <div class="description">
+              <h4>Dashboard</h4>
+              <p>
+                Dynamic, responsive analytics dashboard displaying real-time
+                data, interactive charts, and KPIs for insightful decisions.
+              </p>
+            </div>
+            <div class="card-footer">
+              <div class="skills">
+              <i class="fa-brands fa-html5 html-i"></i>
+              <i class="fa-brands fa-css3-alt css-i"></i>
+            </div>
+            <div class="live-preview">
+              <a
+                target="_blank"
+                href="https://github.com/Kareem-Safwat/Dashboard"
+                title="See The Code"
+                ><i class="fa-brands fa-github"></i
+              ></a>
+              <a
+                target="_blank"
+                href="https://kareem-safwat.github.io/Dashboard/"
+                title="Live Preview"
+                ><i class="fa-solid fa-up-right-from-square"></i
+              ></a>
+            </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!--? Start Contact Section -->
+    <div class="contact sec-margin vh-100 p-relative" id="contact">
+      <div class="heading">
+        <h2>Contact</h2>
+        <p>Code starts with conversation.</p>
+      </div>
+      <div class="contact-content">
+        <div class="contact-form-container">
+          <form action="https://formspree.io/f/mjkwlqyl" method="POST" class="contact-form">
+              <input type="text" id="name" name="name" placeholder="Your Name" required />
+              <input type="email" id="email" name="email" placeholder="Your Email" required />
+              <input type="text" id="subject" name="subject" placeholder="Subject" required />
+              <textarea id="message" name="message" rows="6" placeholder="Your Message" required ></textarea>
+            <button class="button">
+              <div class="outline"></div>
+              <div class="state state--default">
+                <div class="icon">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    height="1.2em"
+                    width="1.2em"
+                  >
+                    <g style="filter: url(#shadow)">
+                      <path
+                        fill="currentColor"
+                        d="M14.2199 21.63C13.0399 21.63 11.3699 20.8 10.0499 16.83L9.32988 14.67L7.16988 13.95C3.20988 12.63 2.37988 10.96 2.37988 9.78001C2.37988 8.61001 3.20988 6.93001 7.16988 5.60001L15.6599 2.77001C17.7799 2.06001 19.5499 2.27001 20.6399 3.35001C21.7299 4.43001 21.9399 6.21001 21.2299 8.33001L18.3999 16.82C17.0699 20.8 15.3999 21.63 14.2199 21.63ZM7.63988 7.03001C4.85988 7.96001 3.86988 9.06001 3.86988 9.78001C3.86988 10.5 4.85988 11.6 7.63988 12.52L10.1599 13.36C10.3799 13.43 10.5599 13.61 10.6299 13.83L11.4699 16.35C12.3899 19.13 13.4999 20.12 14.2199 20.12C14.9399 20.12 16.0399 19.13 16.9699 16.35L19.7999 7.86001C20.3099 6.32001 20.2199 5.06001 19.5699 4.41001C18.9199 3.76001 17.6599 3.68001 16.1299 4.19001L7.63988 7.03001Z"
+                      ></path>
+                      <path
+                        fill="currentColor"
+                        d="M10.11 14.4C9.92005 14.4 9.73005 14.33 9.58005 14.18C9.29005 13.89 9.29005 13.41 9.58005 13.12L13.16 9.53C13.45 9.24 13.93 9.24 14.22 9.53C14.51 9.82 14.51 10.3 14.22 10.59L10.64 14.18C10.5 14.33 10.3 14.4 10.11 14.4Z"
+                      ></path>
+                    </g>
+                    <defs>
+                      <filter id="shadow">
+                        <fedropshadow
+                          flood-opacity="0.6"
+                          stdDeviation="0.8"
+                          dy="1"
+                          dx="0"
+                        ></fedropshadow>
+                      </filter>
+                    </defs>
+                  </svg>
+                </div>
+                <p>
+                  <span style="--i:0">S</span>
+                  <span style="--i:1">e</span>
+                  <span style="--i:2">n</span>
+                  <span style="--i:3">d</span>
+                  <span style="--i:4"> </span>
+                  <span style="--i:5">M</span>
+                  <span style="--i:6">e</span>
+                  <span style="--i:7">s</span>
+                  <span style="--i:8">s</span>
+                  <span style="--i:9">a</span>
+                  <span style="--i:10">g</span>
+                  <span style="--i:11">e</span>
+                </p>
+              </div>
+              <div class="state state--sent">
+                <div class="icon">
+                  <svg
+                    stroke="black"
+                    stroke-width="0.5px"
+                    width="1.2em"
+                    height="1.2em"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <g style="filter: url(#shadow)">
+                      <path
+                        d="M12 22.75C6.07 22.75 1.25 17.93 1.25 12C1.25 6.07 6.07 1.25 12 1.25C17.93 1.25 22.75 6.07 22.75 12C22.75 17.93 17.93 22.75 12 22.75ZM12 2.75C6.9 2.75 2.75 6.9 2.75 12C2.75 17.1 6.9 21.25 12 21.25C17.1 21.25 21.25 17.1 21.25 12C21.25 6.9 17.1 2.75 12 2.75Z"
+                        fill="currentColor"
+                      ></path>
+                      <path
+                        d="M10.5795 15.5801C10.3795 15.5801 10.1895 15.5001 10.0495 15.3601L7.21945 12.5301C6.92945 12.2401 6.92945 11.7601 7.21945 11.4701C7.50945 11.1801 7.98945 11.1801 8.27945 11.4701L10.5795 13.7701L15.7195 8.6301C16.0095 8.3401 16.4895 8.3401 16.7795 8.6301C17.0695 8.9201 17.0695 9.4001 16.7795 9.6901L11.1095 15.3601C10.9695 15.5001 10.7795 15.5801 10.5795 15.5801Z"
+                        fill="currentColor"
+                      ></path>
+                    </g>
+                  </svg>
+                </div>
+                <p>
+                  <span style="--i:5">S</span>
+                  <span style="--i:6">e</span>
+                  <span style="--i:7">n</span>
+                  <span style="--i:8">t</span>
+                  <span style="--i:9">!</span>
+                </p>
+              </div>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <!--? Start footer Section -->
+    <div class="footer">
+      <p><b>&copy; 2026 <span>Kareem Safwat</span>. All rights reserved</b></p>
+    </div>
+
+    <!-- JavaScript for 3D model -->
+    <script src="js/app.js"></script>
+  </body>
 </html>
